@@ -35,8 +35,9 @@ class EventSystem{
 
     public:
 
-    //event_management.cpp header
     EventSystem();
+
+    //event_management.cpp header
     void initializeEvents();
     void displayEvents();
     Event* findEvent(int eventCode);

@@ -1,7 +1,7 @@
 #include "event_system.hpp"
 
-
-void registerStudent(Event Events[], int totalEvents, Registration registrations[], int& totalRegistrations) {
+//Register a student
+void EventSystem::registerStudent() {
     if (totalRegistrations >= 100) {
         cout << "Registration list is full.\n";
         return;
@@ -21,7 +21,7 @@ void registerStudent(Event Events[], int totalEvents, Registration registrations
 
     int foundIndex = -1;
     for (int i = 0; i < totalEvents; i++) {
-        if (Events[i].eventCode == reg.eventCode) {
+        if (events[i].eventCode == reg.eventCode) {
             foundIndex = i;
             break;
         }
@@ -39,7 +39,7 @@ void registerStudent(Event Events[], int totalEvents, Registration registrations
         }
     }
 
-    if (count >= Events[foundIndex].capacity) {
+    if (count >= events[foundIndex].capacity) {
         cout << "Event has reached full capacity.\n";
         return;
     }
@@ -50,24 +50,29 @@ void registerStudent(Event Events[], int totalEvents, Registration registrations
     cout << "Event registered successfully.\n";
 }
 
-void viewRegistrations(const Registration registrations[], int totalRegistrations) {
+
+//View the list of student registrations
+void EventSystem::viewRegistrations() {
     if (totalRegistrations == 0) {
         cout << "No registrations found.\n";
         return;
     }
 
-    cout << left << setw(15) << "Matric No"
-         << setw(25) << "Student Name"
-         << setw(12) << "Event Code" << '\n';
+
+    cout << '\n' << left << setw(15) << "Matric No"
+         << setw(35) << "Student Name"
+         << setw(15) << "Event Code" << '\n';
 
     for (int i = 0; i < totalRegistrations; i++) {
         cout << left << setw(15) << registrations[i].matricNumber
-             << setw(25) << registrations[i].studentName
-             << setw(12) << registrations[i].eventCode << '\n';
+             << setw(35) << registrations[i].studentName
+             << setw(15) << registrations[i].eventCode << '\n';
     }
 }
 
-void cancelRegistration(Registration registrations[], int& totalRegistrations) {
+
+//Cancel a student's registration
+void EventSystem::cancelRegistration() {
     if (totalRegistrations == 0) {
         cout << "No registrations to cancel.\n";
         return;

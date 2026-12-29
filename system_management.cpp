@@ -2,13 +2,13 @@
 
 //Display the menu
 void EventSystem::displayMenu(){
-    cout << "========University Event Registration System=======\n\n";
+    cout << "\n\n========University Event Registration System=======\n\n";
     cout << "1. View Available Events\n";
     cout << "2. Register Student\n";
-    cout << "3. Display Students Registration\n";
+    cout << "3. View Students Registration\n";
     cout << "4. Search for an event\n";
-    cout << "4. Cancel Registration\n";
-    cout << "5. Exit Program\n\n";
+    cout << "5. Cancel Registration\n";
+    cout << "6. Exit Program\n\n";
     cout << "Enter your choice: ";
 
 }
@@ -27,14 +27,14 @@ void EventSystem::saveData(){
         file << string(60, '=') << endl;
         file << left << setw(15) << "Matric Number"
              << left << setw(35) << "Student Name"
-             << right << setw(10) << "Event Code" << endl;
+             << setw(10) << "Event Code" << endl;
         file << string(60, '-') << endl;
 
         
         for(int i = 0; i < totalRegistrations; i++){  
             file << left << setw(15) << registrations[i].matricNumber
                  << left << setw(35) << registrations[i].studentName
-                 << right << setw(10) << registrations[i].eventCode << "\n";
+                 << setw(10) << registrations[i].eventCode << "\n";
         } file.close();
         
     }
