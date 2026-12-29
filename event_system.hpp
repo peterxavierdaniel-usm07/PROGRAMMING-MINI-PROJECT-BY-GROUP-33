@@ -35,6 +35,13 @@ class EventSystem{
 
     public:
 
+    //event_management.cpp header
+    EventSystem();
+    void initializeEvents();
+    void displayEvents();
+    Event* findEvent(int eventCode);
+    bool hasCapacity(int eventCode);
+
     //event_search.cpp header
     void searchEvent();
     void displayEventDetails(const Event* event);
