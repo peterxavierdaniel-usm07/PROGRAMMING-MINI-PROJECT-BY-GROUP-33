@@ -27,7 +27,7 @@ class EventSystem{
 
     private:
 
-    Event Events[0];
+    Event Events[4];
     Registration registrations[100];
 
     int totalEvents;
