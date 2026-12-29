@@ -1,6 +1,7 @@
 #include "event_system.hpp"
 
-void registerEvent(Event Events[], int totalEvents, Registration registrations[], int& totalRegistrations) {
+
+void registerStudent(Event Events[], int totalEvents, Registration registrations[], int& totalRegistrations) {
     if (totalRegistrations >= 100) {
         cout << "Registration list is full.\n";
         return;

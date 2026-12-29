@@ -49,7 +49,7 @@ class EventSystem{
     int countEventRegistrations(int eventCode);
 
     //registration.cpp
-    void registerEvent();
+    void registerStudent();
     void viewRegistrations();
     void cancelRegistration();
 
