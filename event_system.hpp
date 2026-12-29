@@ -54,6 +54,10 @@ class EventSystem{
     void loadData();
     void runSystem();
 
+    //registration.cpp
+    void registerEvent();
+    void viewRegistrations();
+    void cancelRegistration();
 };
 
 #endif
