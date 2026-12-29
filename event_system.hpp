@@ -35,17 +35,17 @@ class EventSystem{
 
     public:
 
-    //system_management.cpp header
-    void displayMenu();
-    void saveData();
-    void loadData();
-    void runSystem();
-
     //event_search.cpp header
     void searchEvent();
     void displayEventDetails(const Event* event);
     int findEventIndex(int eventCode);
     int countEventRegistrations(int eventCode);
+
+    //system_management.cpp header
+    void displayMenu();
+    void saveData();
+    void loadData();
+    void runSystem();
 
 };
 
