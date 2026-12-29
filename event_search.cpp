@@ -36,3 +36,24 @@ void EventSystem::displayEventDetails(const Event* event){
     cout << "Registered Students: "
          << countEventRegistrations(event->eventCode) << endl;
 }
+
+//Find the position of an event
+int EventSystem::findEventIndex(int eventCode){
+    for(int i = 0; i < totalEvents; i++){
+        if(events[i].eventCode == eventCode){
+            return i;
+        }
+    }
+    return -1;
+}
+
+//Count students registered for an event
+int EventSystem::countEventRegistrations(int eventCode){
+    int count = 0;
+    for(int i = 0; i < totalRegistrations; i++){
+        if(registrations[i].eventCode == eventCode){
+            count++;
+        }
+    }
+    return count;
+}
