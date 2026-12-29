@@ -3,7 +3,7 @@
 //Display the menu
 void EventSystem::displayMenu(){
     cout << "========University Event Registration System=======\n\n";
-    cout << "1. Display Available Events\n";
+    cout << "1. View Available Events\n";
     cout << "2. Register Student\n";
     cout << "3. Display Students Registration\n";
     cout << "4. Search for an event\n";
@@ -114,7 +114,7 @@ void EventSystem::runSystem(){
                 break;
 
                 case 3:
-                displayRegistrations();
+                viewRegistrations();
                 break;
 
                 case 4:

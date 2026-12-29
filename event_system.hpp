@@ -48,16 +48,16 @@ class EventSystem{
     int findEventIndex(int eventCode);
     int countEventRegistrations(int eventCode);
 
-    //system_management.cpp header
-    void displayMenu();
-    void saveData();
-    void loadData();
-    void runSystem();
-
     //registration.cpp
     void registerEvent();
     void viewRegistrations();
     void cancelRegistration();
+
+     //system_management.cpp header
+    void displayMenu();
+    void saveData();
+    void loadData();
+    void runSystem();
 };
 
 #endif
